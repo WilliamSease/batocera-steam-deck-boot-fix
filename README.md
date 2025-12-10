@@ -10,5 +10,5 @@ chmod +x ./boot_fix.sh
 
 Run ./boot_fix.sh from ssh so you can see it work immediately and you should have no further problems.
 
-Make sure to edit boot_fix.sh based on the configuration of your EFI table.
+Make sure to edit boot_fix.sh based on the configuration of your EFI table, which you can see by running efibootmgr.
 
