@@ -1,4 +1,4 @@
-Fix for a weird bug that causes Batocera to rewrite boot order
+Fix for a weird behavior that causes Batocera to rewrite boot order on Steam Deck when run from an SD Card.
 
 ssh into your steam deck while Batocera is running. 
 
